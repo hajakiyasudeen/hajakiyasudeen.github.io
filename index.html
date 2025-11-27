@@ -1,9 +1,431 @@
-<html>
-  <head>
-    <title>My Portfolio</title>
-  </head>
-  <body>
-    <h1>Welcome to my portfolio!</h1>
-    <p>iOS Developer | Swift | SwiftUI</p>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haja Kiyasudeen - Senior iOS Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Haja Kiyasudeen</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Senior iOS Developer
+                    <span class="highlight">with 10+ Years Experience</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Crafting exceptional iOS applications with Swift, SwiftUI, and cutting-edge Apple technologies.
+                    Passionate about clean architecture and delivering outstanding user experiences.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">View Projects</a>
+                    <a href="#contact" class="btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <i class="fab fa-apple"></i>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a passionate Senior iOS Developer with over 10 years of experience in creating
+                        innovative and user-centric mobile applications. Throughout my career, I've had the
+                        privilege of working with diverse teams and clients, delivering high-quality iOS
+                        solutions that have impacted millions of users.
+                    </p>
+                    <p>
+                        My expertise spans across the entire iOS development ecosystem, from Swift and
+                        Objective-C to the latest SwiftUI and iOS frameworks. I'm particularly passionate
+                        about clean architecture, performance optimization, and mentoring junior developers.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>10+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Apps Delivered</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>20+</h3>
+                            <p>Team Members Mentored</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Senior iOS Developer</h3>
+                        <h4>Wall Street English • Jun 2021 - May 2025</h4>
+                        <ul>
+                            <li>Led development of multiple enterprise iOS apps, collaborating with cross functional teams</li>
+                            <li>Migrated legacy UIKit screens to SwiftUI and modularized the app with Swift Package Manager</li>
+                            <li>Implemented CI/CD pipelines reducing deployment time by 60%</li>
+                            <li>Implemented real-time features using Zoom Video SDK and WebSocket connections</li>
+                            <li>Mentored junior developers and conducted technical interviews</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>iOS Developer</h3>
+                        <h4>ROOMCO DMCC • Feb 2019 - April 2020</h4>
+                        <ul>
+                            <li>Developed 20+ iOS applications for various clients</li>
+                            <li>Integrated complex APIs and third-party services</li>
+                            <li>Optimized app performance improving load times by 40%</li>
+                            <li>Collaborated with design teams to implement pixel-perfect UIs</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>iOS Developer</h3>
+                        <h4>Enterprise Mobility • Mar 2018 - January 2019</h4>
+                        <ul>
+                            <li>Built iOS app from scratch that reached 1M+ downloads</li>
+                            <li>Implemented real-time features using WebSocket connections</li>
+                            <li>Worked closely with backend team to design APIs</li>
+                            <li>Participated in agile development processes</li>
+                        </ul>
+                    </div>
+                </div>
+               <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>iOS Developer</h3>
+                        <h4>O Clock Software Private Limited • Jun 2015 - Sep 2017</h4>
+                        <ul>
+                            <li>Worked with experienced team members and maintain the quality of application</li>
+                            <li>Ensure the responsiveness of application</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Learn English with WSE</h3>
+                        <p>An English learn app designed to make language more effective, interactive, and engaging for students</p>
+                        <div class="project-tech">
+                            <span>SwiftUI</span>
+                            <span>Combine</span>
+                            <span>MVVM</span>
+                            <span>Socket</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://apps.apple.com/us/app/learn-english-with-wse/id1164595089" class="project-link">
+                                <i class="fab fa-app-store"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Digital Classroom</h3>
+                        <p>A comprehensive health tracking app with HealthKit integration, workout tracking,
+                           and AI-powered recommendations for better health outcomes.</p>
+                        <div class="project-tech">
+                            <span>Swift</span>
+                            <span>Zoom Video SDK</span>
+                            <span>Socket.IO</span>
+                            <span>Charts</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://apps.apple.com/us/app/wse-digital-classroom/id1435467751" class="project-link">
+                                <i class="fab fa-app-store"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>ROOMCO</h3>
+                        <p>A feature-rich messaging application with end-to-end encryption, media sharing,
+                           group chats, and advanced notification system.</p>
+                        <div class="project-tech">
+                            <span>Firebase</span>
+                            <span>Socket.IO</span>
+                            <span>Push Notifications</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://apps.apple.com/us/app/roomco-chat-and-communities/id1324053354" class="project-link">
+                                <i class="fab fa-app-store"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Financial Management App</h3>
+                        <p>A secure financial app with expense tracking, budget management, investment portfolio,
+                           and advanced analytics with beautiful charts and insights.</p>
+                        <div class="project-tech">
+                            <span>UIKit</span>
+                            <span>Core Data</span>
+                            <span>Security Framework</span>
+                            <span>Biometrics</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages & Frameworks</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>Swift</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>SwiftUI</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>UIKit</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Objective-C</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Architecture & Patterns</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>MVVM</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>VIPER</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Clean Architecture</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Coordinator Pattern</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>Xcode</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Git</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Fastlane</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Firebase</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Apple Frameworks</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>Core Data</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Combine</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>AVFoundation</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>CloudKit</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">I'm currently available for new opportunities. Let's connect!</p>
+            <div class="contact-grid">
+                <a href="mailto:hajakiyasudeen@gmail.com" class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>hajakiyasudeen@gmail.com</p>
+                </a>
+                <a href="tel:+919865764896" class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <h3>Phone</h3>
+                    <p>+91 9865764896</p>
+                </a>
+                <a href="https://linkedin.com/in/hajakiyasudeen" target="_blank" class="contact-card">
+                    <div class="contact-icon">💼</div>
+                    <h3>LinkedIn</h3>
+                    <p>linkedin.com/in/hajakiyasudeen</p>
+                </a>
+                <a href="https://github.com/maneesh888" target="_blank" class="contact-card">
+                    <div class="contact-icon">💻</div>
+                    <h3>GitHub</h3>
+                    <p>github.com/hajakiyasudeen</p>
+                </a>
+            </div>
+            <div class="contact-cta">
+                <a href="mailto:hajakiyasudeen@gmail.com" class="btn btn-primary btn-large">Send me an email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Haja Kiyasudeen. All rights reserved.</p>
+                <p>Built with ❤️ for iOS Development</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html>
